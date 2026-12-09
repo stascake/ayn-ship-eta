@@ -1,6 +1,6 @@
 {
  "source": "https://www.ayntec.com/pages/shipment-dashboard",
- "checked_at": "2026-12-09T01:17Z",
+ "checked_at": "2026-12-09T16:31Z",
  "snapshots": [
   "20251103",
   "20251124",
@@ -69,7 +69,8 @@
   "20261116",
   "20261119",
   "20261123",
-  "20261201"
+  "20261201",
+  "20261209"
  ],
  "batches": [
   {
@@ -4294,6 +4295,101 @@
      "model": "Odin3 Portal Max Black",
      "from": 3217,
      "to": 3234
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "model": "Thor Clear Purple Max",
+     "from": 3140,
+     "to": 3365
+    },
+    {
+     "model": "Thor Clear Purple Pro",
+     "from": 3198,
+     "to": 3425
+    },
+    {
+     "model": "Thor Rainbow Max",
+     "from": 3168,
+     "to": 3271
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "model": "Thor Rainbow Max (512)",
+     "from": 3264,
+     "to": 3336
+    },
+    {
+     "model": "Thor White Pro",
+     "from": 3163,
+     "to": 3458
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "model": "Thor Black Max (512)",
+     "from": 3081,
+     "to": 3208
+    },
+    {
+     "model": "Thor Black Pro",
+     "from": 3352,
+     "to": 3410
+    },
+    {
+     "model": "Thor Clear Purple Max (512)",
+     "from": 3198,
+     "to": 3284
+    },
+    {
+     "model": "Thor Rainbow Max",
+     "from": 3271,
+     "to": 3340
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "model": "Odin3 Portal Base Black",
+     "from": 3313,
+     "to": 3390
+    },
+    {
+     "model": "Odin3 Portal Max 512 White",
+     "from": 3210,
+     "to": 3417
+    },
+    {
+     "model": "Thor Black Max",
+     "from": 3195,
+     "to": 3284
+    },
+    {
+     "model": "Thor Clear Purple Max (512)",
+     "from": 3284,
+     "to": 3417
+    },
+    {
+     "model": "Thor Clear Purple Pro",
+     "from": 3425,
+     "to": 3469
+    },
+    {
+     "model": "Thor Rainbow Pro",
+     "from": 3173,
+     "to": 3445
     }
    ]
   }
